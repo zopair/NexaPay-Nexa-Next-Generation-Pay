@@ -151,3 +151,7 @@ Open `http://localhost:8000/`. The Pages workflow copies only the root `index.ht
 Public project attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 The existing Arabic rights statement in this README is preserved verbatim. The separate `docs/IP_DECLARATION.md` currently names **Abid Gateway**, not NexaPay, and contains blank declarant/signature fields; it must not be presented as a completed NexaPay ownership declaration. Git history and timestamp records are supporting provenance evidence, not a substitute for a signed legal declaration or independent legal advice.
+
+---
+
+**Ownership certificate:** [ZOP-2026-023](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-023) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
